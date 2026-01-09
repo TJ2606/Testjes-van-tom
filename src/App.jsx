@@ -9,16 +9,22 @@ import MonthView from './views/MonthView'
 import YearView from './views/YearView'
 import PictogramLibrary from './views/PictogramLibrary'
 import Settings from './views/Settings'
+import CircuitSimulator from './views/CircuitSimulator'
 import './App.css'
 
 const App = () => {
-  const [currentView, setCurrentView] = useState('day')
+  const [currentView, setCurrentView] = useState('circuit')
   const [selectedDate, setSelectedDate] = useState(new Date())
   const [showLibrary, setShowLibrary] = useState(false)
   const [showSettings, setShowSettings] = useState(false)
 
   const pictograms = usePictograms()
   const schedule = useSchedule()
+
+  // Circuit view hoeft niet te laden
+  if (currentView === 'circuit') {
+    return <CircuitSimulator />
+  }
 
   if (pictograms.loading || schedule.loading) {
     return (
@@ -31,6 +37,8 @@ const App = () => {
 
   const renderView = () => {
     switch (currentView) {
+      case 'circuit':
+        return <CircuitSimulator />
       case 'day':
         return <DayView date={selectedDate} pictograms={pictograms} schedule={schedule} />
       case 'week':
@@ -40,7 +48,7 @@ const App = () => {
       case 'year':
         return <YearView date={selectedDate} pictograms={pictograms} schedule={schedule} />
       default:
-        return <DayView date={selectedDate} pictograms={pictograms} schedule={schedule} />
+        return <CircuitSimulator />
     }
   }
 
