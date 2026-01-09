@@ -1,0 +1,140 @@
+.settings {
+  background: white;
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-xl);
+  width: 90vw;
+  max-width: 700px;
+  max-height: 90vh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.settings__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--spacing-xl);
+  border-bottom: 1px solid var(--gray-200);
+}
+
+.settings__header h2 {
+  margin: 0;
+}
+
+.settings__content {
+  flex: 1;
+  overflow-y: auto;
+  padding: var(--spacing-xl);
+}
+
+.settings__section {
+  margin-bottom: var(--spacing-2xl);
+}
+
+.settings__section:last-child {
+  margin-bottom: 0;
+}
+
+.settings__section h3 {
+  margin-bottom: var(--spacing-lg);
+  color: var(--gray-900);
+  font-size: 1.25rem;
+}
+
+.settings__info {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.settings__info-item {
+  display: flex;
+  justify-content: space-between;
+  padding: var(--spacing-md);
+  background: var(--gray-50);
+  border-radius: var(--radius-md);
+}
+
+.settings__info-label {
+  font-weight: 600;
+  color: var(--gray-700);
+}
+
+.settings__info-value {
+  color: var(--gray-600);
+}
+
+.settings__stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: var(--spacing-md);
+}
+
+.settings__stat {
+  background: var(--gray-50);
+  padding: var(--spacing-lg);
+  border-radius: var(--radius-lg);
+  text-align: center;
+}
+
+.settings__stat--success {
+  background: var(--success);
+  color: white;
+}
+
+.settings__stat-value {
+  font-size: 2.5rem;
+  font-weight: 800;
+  line-height: 1;
+  margin-bottom: var(--spacing-xs);
+}
+
+.settings__stat-label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  opacity: 0.8;
+}
+
+.settings__actions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.settings__actions .btn {
+  justify-content: flex-start;
+  text-align: left;
+}
+
+.btn--warning {
+  background: var(--warning);
+  color: white;
+}
+
+.btn--warning:hover {
+  background: #E67E22;
+}
+
+.settings__about {
+  color: var(--gray-600);
+  line-height: 1.6;
+}
+
+.settings__about p {
+  margin-bottom: var(--spacing-md);
+}
+
+.settings__about strong {
+  color: var(--primary);
+  font-weight: 700;
+}
+
+@media (max-width: 768px) {
+  .settings {
+    width: 100vw;
+    height: 100vh;
+    max-height: 100vh;
+    border-radius: 0;
+  }
+}

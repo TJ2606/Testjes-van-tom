@@ -1,0 +1,94 @@
+.pictogram {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-sm);
+  cursor: pointer;
+  user-select: none;
+  transition: transform 0.2s ease;
+}
+
+.pictogram:hover {
+  transform: scale(1.05);
+}
+
+.pictogram:active {
+  transform: scale(0.98);
+}
+
+.pictogram__card {
+  position: relative;
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  transition: all 0.2s ease;
+  background-color: white;
+}
+
+.pictogram__card:hover {
+  box-shadow: var(--shadow-lg);
+}
+
+.pictogram__emoji {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
+.pictogram__image {
+  width: 70%;
+  height: 70%;
+  object-fit: cover;
+  border-radius: var(--radius-md);
+}
+
+.pictogram__checkmark {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  width: 30px;
+  height: 30px;
+  background-color: var(--success);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  box-shadow: var(--shadow-md);
+}
+
+.pictogram__checkmark svg {
+  width: 20px;
+  height: 20px;
+  stroke-width: 3;
+}
+
+.pictogram--completed {
+  opacity: 0.6;
+}
+
+.pictogram--completed .pictogram__card {
+  filter: grayscale(0.3);
+}
+
+.pictogram__label {
+  text-align: center;
+  font-weight: 600;
+  font-size: 0.875rem;
+  line-height: 1.3;
+  word-wrap: break-word;
+  color: var(--gray-800);
+}
+
+/* Draggable state */
+.pictogram[draggable="true"] {
+  cursor: grab;
+}
+
+.pictogram[draggable="true"]:active {
+  cursor: grabbing;
+}

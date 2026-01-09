@@ -1,173 +1,198 @@
-# Visuele Agenda - iPad App voor Kinderen met Autisme
+# 📅 Visuele Agenda - Web App
 
-Een iPad-native app speciaal ontwikkeld voor kinderen met non-verbaal autisme om hun dag, week, maand en jaar visueel weer te geven met aanpasbare pictogrammen.
+Een **web-gebaseerde visuele agenda** speciaal ontworpen voor kinderen met non-verbaal autisme. Help je kind hun dag, week, maand en jaar te begrijpen met aanpasbare pictogrammen!
 
-## 📱 Functies
+## 🌟 Waarom deze app?
 
-### Meerdere Weergave Modi
-- **Dag weergave**: Gedetailleerde tijdlijn met pictogrammen voor dagelijkse activiteiten
-- **Week weergave**: Overzicht van alle activiteiten per dag van de week
-- **Maand weergave**: Kalender overzicht met pictogrammen per dag
-- **Jaar weergave**: Statistieken en meest gebruikte pictogrammen per maand
+Deze app is gemaakt voor ouders van kinderen met autisme die:
+- Visuele ondersteuning nodig hebben voor dagelijkse routines
+- Baat hebben bij voorspelbaarheid en structuur
+- Pictogrammen gebruiken om te communiceren
+- Eigen foto's willen gebruiken naast standaard pictogrammen
 
-### Pictogram Beheer
-- **Standaard bibliotheek**: 15+ kant-en-klare pictogrammen voor dagelijkse activiteiten
-- **Eigen foto's**: Importeer je eigen foto's als pictogrammen
-- **Categoriën**: Organiseer pictogrammen in categorieën (Eten, Activiteiten, Dagelijkse Routine, etc.)
-- **Kleuren**: Pas achtergrondkleuren aan voor betere herkenning
-- **SF Symbols**: Gebruik Apple's SF Symbols of eigen afbeeldingen
+## ✨ Belangrijkste Functies
 
-### Planning Functies
-- **Drag & drop**: Sleep pictogrammen naar de agenda
-- **Tijd planning**: Voeg optioneel tijden en duur toe aan activiteiten
-- **Notities**: Voeg extra informatie toe aan activiteiten
-- **Voltooien**: Markeer activiteiten als voltooid met een simpele tik
-- **Dupliceren**: Kopieer een hele week naar een andere week
+### 📊 Vier Weergave Modi
+- **Dag** - Gedetailleerde tijdlijn met grote pictogrammen
+- **Week** - Overzicht van alle 7 dagen
+- **Maand** - Kalender met pictogrammen
+- **Jaar** - Statistieken per maand
 
-### Data Beheer
-- **Automatisch opslaan**: Al je gegevens worden automatisch opgeslagen
-- **Geen internet nodig**: Alles werkt offline
-- **Privacy**: Je gegevens blijven op het apparaat
+### 🎨 Pictogram Beheer
+- **20 standaard pictogrammen** voor veelvoorkomende activiteiten
+- **Upload eigen foto's** vanuit je apparaat
+- **Emoji's** als snelle pictogrammen
+- **Kleuren aanpassen** voor betere herkenning
+- **Categorieën** voor overzicht
 
-## 🏗️ Project Structuur
+### ⚡ Handige Features
+- **Drag & drop** - Sleep pictogrammen naar de agenda
+- **Tijden toevoegen** - Optioneel met duur in minuten
+- **Notities** - Voeg extra informatie toe
+- **Voltooien** - Tik op pictogrammen om af te vinken
+- **Offline** - Werkt zonder internetverbinding
+- **Auto-save** - Alles wordt automatisch opgeslagen
 
-```
-VisueleAgenda/
-├── VisueleAgenda/
-│   ├── VisueleAgendaApp.swift          # App entry point
-│   ├── Models/
-│   │   ├── Pictogram.swift             # Pictogram data model
-│   │   └── ScheduleItem.swift          # Agenda item model
-│   ├── ViewModels/
-│   │   ├── ScheduleManager.swift       # Agenda beheer
-│   │   └── PictogramLibrary.swift      # Pictogram bibliotheek
-│   ├── Views/
-│   │   ├── ContentView.swift           # Hoofd navigatie
-│   │   ├── DayView.swift               # Dag weergave
-│   │   ├── WeekView.swift              # Week weergave
-│   │   ├── MonthView.swift             # Maand weergave
-│   │   ├── YearView.swift              # Jaar weergave
-│   │   ├── PictogramLibraryView.swift  # Pictogram beheer
-│   │   ├── AddEditPictogramView.swift  # Pictogram formulier
-│   │   ├── AddScheduleItemView.swift   # Activiteit toevoegen
-│   │   ├── SettingsView.swift          # Instellingen
-│   │   └── Components/
-│   │       └── PictogramView.swift     # Herbruikbaar component
-│   └── Info.plist                      # App configuratie
-└── README.md
+### 💾 Data Beheer
+- Data wordt opgeslagen in je **browser** (localStorage)
+- **Geen account** nodig
+- **Privacy** - Alles blijft op je apparaat
+- **Backup functie** - Export je data als JSON bestand
+
+## 🚀 Installatie & Gebruik
+
+### Optie 1: Lokaal draaien op je PC
+
+```bash
+# 1. Installeer dependencies
+npm install
+
+# 2. Start development server
+npm run dev
+
+# App opent automatisch op http://localhost:3000
 ```
 
-## 🚀 Installatie
+### Optie 2: Bouwen voor productie
 
-### Vereisten
-- Xcode 15.0 of nieuwer
-- iOS 17.0 of nieuwer
-- iPad (geoptimaliseerd voor iPad, maar werkt ook op iPhone)
+```bash
+# Bouw de app
+npm run build
 
-### Stappen
-1. Open Xcode
-2. Kies "Create a new Xcode project"
-3. Selecteer "App" onder iOS
-4. Configuratie:
-   - **Product Name**: VisueleAgenda
-   - **Team**: Jouw Apple Developer Team
-   - **Organization Identifier**: com.jouwnaam
-   - **Interface**: SwiftUI
-   - **Language**: Swift
-   - **Storage**: None
-5. Plaats alle bestanden uit deze repository in het project
-6. Zorg ervoor dat alle Swift bestanden zijn toegevoegd aan de target
-7. Build en run op je iPad
+# Resultaat staat in 'dist/' folder
+# Upload deze naar een webserver of open index.html lokaal
+```
 
-## 💡 Gebruik
+De app werkt op:
+- ✅ Desktop (Windows, Mac, Linux)
+- ✅ Laptop
+- ✅ Tablet (iPad, Android)
+- ✅ Moderne browsers (Chrome, Firefox, Safari, Edge)
+
+## 📱 Hoe te gebruiken
 
 ### Een Pictogram Toevoegen
-1. Tik op "Pictogrammen" in de sidebar
-2. Tik op het + icoon
-3. Vul de naam in
-4. Kies tussen systeem symbool of eigen foto
+1. Klik op **"🎨 Pictogrammen"** in de zijbalk
+2. Klik op **"+ Nieuw Pictogram"**
+3. Vul naam in (bijv. "Zwemmen")
+4. Kies een emoji (🏊) of upload een foto
 5. Selecteer een categorie en kleur
-6. Tik op "Toevoegen"
+6. Klik **"Toevoegen"**
 
 ### Een Activiteit Plannen
-1. Selecteer de gewenste dag in de dagweergave
-2. Sleep een pictogram van de sidebar naar het midden
-3. Of: tik op de + knop om details in te vullen
-4. Voeg optioneel een tijd en duur toe
-5. Voeg eventueel notities toe
+
+**Methode 1: Drag & Drop**
+1. Ga naar Dag weergave
+2. Sleep een pictogram van de zijbalk naar het midden
+3. Klaar!
+
+**Methode 2: Met details**
+1. Sleep een pictogram
+2. Klik op het ✏️ icoon
+3. Voeg tijd, duur en notities toe
+4. Opslaan
 
 ### Activiteit Voltooien
-- Tik gewoon op een pictogram in de tijdlijn
-- Een groen vinkje verschijnt
+- Tik op een pictogram in de planning
+- Een groen vinkje verschijnt ✅
 - Tik nogmaals om ongedaan te maken
 
-## 🎨 Aanpassingen
+## 🎯 Praktische Tips
 
-### Standaard Pictogrammen
-De app bevat 15 standaard pictogrammen:
-- **Eten**: Ontbijt, Lunch, Avondeten
-- **Dagelijkse Routine**: Slapen, Douchen, Tanden poetsen, Aankleden
-- **Activiteiten**: School, Spelen, Therapie, Buiten spelen, TV kijken, Muziek
-- **Transport**: Auto rijden
-- **Sociaal**: Bezoek
+### Voor Ouders
+- Start klein met 3-5 activiteiten per dag
+- Gebruik **foto's van je eigen kind** voor herkenning
+- Maak foto's van specifieke locaties (school, therapie)
+- Gebruik **consistente kleuren** per categorie
+- Laat je kind **zelf afvinken** waar mogelijk
 
-### Eigen Pictogrammen Maken
-1. Gebruik de "Thuis bij Muis" pictogrammen of andere bronnen
-2. Sla afbeeldingen op in je iPad fotobibliotheek
-3. Importeer ze via de app
-4. Of: gebruik SF Symbols voor snelle pictogrammen
+### Categorie Ideeën
+- 🍽️ **Eten** - Ontbijt, lunch, diner, snack
+- 🛁 **Dagelijkse Routine** - Douchen, tanden poetsen, aankleden
+- 📚 **Activiteiten** - School, huiswerk, spelen
+- 🏥 **Zorg** - Therapie, dokter, medicijnen
+- 🚗 **Transport** - Auto, bus, fietsen
+- 👨‍👩‍👧 **Sociaal** - Familie, vriendjes, bezoek
 
-## 🔧 Technische Details
+## 🛠️ Technische Details
 
 ### Technologieën
-- **SwiftUI**: Moderne UI framework
-- **Combine**: Reactive programming
-- **UserDefaults**: Lokale data opslag
-- **PhotosUI**: Foto import
-- **SF Symbols**: Systeem iconen
+- **React 18** - Moderne UI framework
+- **Vite** - Snelle build tool
+- **CSS3** - Responsive design
+- **localStorage** - Client-side opslag
+- **date-fns** - Datum functies
+
+### Browser Support
+- Chrome 90+
+- Firefox 88+
+- Safari 14+
+- Edge 90+
 
 ### Data Persistentie
-- Schedule items en pictogrammen worden opgeslagen in UserDefaults
-- Foto's worden opgeslagen als JPEG data
-- Automatisch laden bij app start
+Alles wordt opgeslagen in `localStorage`:
+- Pictogrammen
+- Agenda items
+- Instellingen
 
-### iPad Optimalisatie
-- Split view navigatie voor grote schermen
-- Landscape en portrait support
-- Drag & drop support
-- Grid layouts geoptimaliseerd voor tablets
+**Belangrijk:** Data blijft behouden tot je:
+- Browser cache leegt
+- App expliciet reset
+- Browser data verwijdert
 
-## 📝 Toekomstige Verbeteringen
+💡 **Tip:** Maak regelmatig een backup via Instellingen!
 
-Mogelijke uitbreidingen:
-- [ ] iCloud sync tussen apparaten
-- [ ] Geluiden bij pictogrammen
-- [ ] Timers en notificaties
-- [ ] Print functie voor fysieke agenda
-- [ ] Export/import van schema's
-- [ ] Meerdere profielen (voor meerdere kinderen)
-- [ ] Dark mode
-- [ ] Toegankelijkheid verbeteringen (VoiceOver, Dynamic Type)
+## 📁 Project Structuur
 
-## 👨‍👩‍👧 Voor Ouders
+```
+visuele-agenda/
+├── src/
+│   ├── components/         # Herbruikbare componenten
+│   │   ├── Pictogram.jsx   # Pictogram component
+│   │   ├── Header.jsx      # Navigatie header
+│   │   └── Sidebar.jsx     # Zijbalk menu
+│   ├── views/              # Hoofd schermen
+│   │   ├── DayView.jsx     # Dag planning
+│   │   ├── WeekView.jsx    # Week overzicht
+│   │   ├── MonthView.jsx   # Maand kalender
+│   │   ├── YearView.jsx    # Jaar statistieken
+│   │   ├── PictogramLibrary.jsx
+│   │   └── Settings.jsx
+│   ├── hooks/              # Custom React hooks
+│   │   ├── usePictograms.js
+│   │   └── useSchedule.js
+│   ├── services/           # Data layer
+│   │   ├── storage.js      # localStorage wrapper
+│   │   └── defaultPictograms.js
+│   ├── styles/             # Globale styles
+│   │   └── global.css
+│   ├── App.jsx             # Hoofd component
+│   └── main.jsx            # Entry point
+├── index.html              # HTML template
+├── package.json            # Dependencies
+├── vite.config.js          # Vite configuratie
+└── README.md               # Deze file!
+```
 
-Deze app is gebouwd met liefde voor ouders van kinderen met autisme. De focus ligt op:
-- **Eenvoud**: Grote, duidelijke pictogrammen
-- **Flexibiliteit**: Pas alles aan naar jouw situatie
-- **Visuele communicatie**: Maak het dagritme voorspelbaar en begrijpelijk
-- **Zelfstandigheid**: Help je kind meer grip te krijgen op de dag
+## 🔒 Privacy & Veiligheid
 
-### Tips voor Gebruik
-1. Begin klein met een paar pictogrammen per dag
-2. Gebruik herkenbare foto's van je eigen kind
-3. Maak foto's van specifieke locaties (school, therapie, etc.)
-4. Gebruik consistente kleuren per categorie
-5. Laat je kind betrekken bij het "afvinken" van activiteiten
+- ✅ Geen account vereist
+- ✅ Geen server - alles lokaal
+- ✅ Geen tracking of analytics
+- ✅ Geen internet nodig (na laden)
+- ✅ Data blijft op je apparaat
+- ✅ Open source - bekijk de code!
+
+## 💝 Voor Ouders
+
+Deze app is gemaakt met liefde en begrip voor de uitdagingen van ouders met kinderen met autisme.
+
+**Succes en sterkte!** 💪
 
 ## 📄 Licentie
 
-Dit project is ontwikkeld als hulpmiddel voor families met kinderen met autisme.
+Open source - gebruik, pas aan en deel naar wens!
 
-## 🙏 Dankwoord
+---
 
-Geïnspireerd door bestaande tools zoals "Thuis bij Muis" en de behoeften van families met kinderen met autisme.
+**Gemaakt met ❤️ voor kinderen met autisme en hun ouders**

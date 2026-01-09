@@ -1,0 +1,114 @@
+.year-view {
+  padding: var(--spacing-xl);
+  overflow-y: auto;
+}
+
+.year-view__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: var(--spacing-xl);
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.year-view__month {
+  background: white;
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-md);
+  padding: var(--spacing-xl);
+  transition: all 0.2s ease;
+}
+
+.year-view__month:hover {
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-4px);
+}
+
+.year-view__month-header {
+  margin-bottom: var(--spacing-lg);
+  padding-bottom: var(--spacing-md);
+  border-bottom: 2px solid var(--gray-100);
+}
+
+.year-view__month-header h3 {
+  margin: 0;
+  font-size: 1.5rem;
+  color: var(--primary);
+  text-transform: capitalize;
+}
+
+.year-view__month-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--spacing-md);
+  margin-bottom: var(--spacing-lg);
+}
+
+.year-view__stat {
+  background: var(--gray-50);
+  padding: var(--spacing-md);
+  border-radius: var(--radius-lg);
+  text-align: center;
+}
+
+.year-view__stat--success {
+  background: var(--success);
+  color: white;
+}
+
+.year-view__stat-value {
+  font-size: 2rem;
+  font-weight: 800;
+  line-height: 1;
+  margin-bottom: var(--spacing-xs);
+}
+
+.year-view__stat-label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  opacity: 0.8;
+}
+
+.year-view__section-title {
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--gray-600);
+  margin-bottom: var(--spacing-md);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.year-view__pictograms {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-md);
+}
+
+.year-view__pictogram-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-xs);
+}
+
+.year-view__pictogram-count {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--gray-600);
+  background: var(--gray-100);
+  padding: 2px 8px;
+  border-radius: var(--radius-sm);
+}
+
+.year-view__empty {
+  text-align: center;
+  color: var(--gray-400);
+  padding: var(--spacing-2xl) 0;
+  font-size: 0.875rem;
+}
+
+@media (max-width: 768px) {
+  .year-view__grid {
+    grid-template-columns: 1fr;
+  }
+}
